@@ -3,4 +3,4 @@ An aircraft is a vehicle that is able to fly by gaining support from the air. An
 
 ![93557-004-13E80176](https://github.com/user-attachments/assets/63a65010-efe4-43ec-8218-de77e54cd195)
 
-To know more about airplane, go to [Airplane](https://en.wikipedia.org/wiki/Airplane)
+To know more about airplane, visit [Airplane](https://en.wikipedia.org/wiki/Airplane)
